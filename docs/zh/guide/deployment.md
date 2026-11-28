@@ -126,7 +126,7 @@ docker volume create iolinker-data
 docker run --name iolinker -d -p 8080:80 -e Domain=localhost -v iolinker-data:/app iolinker/iolinker:latest
 ```
 
-访问 <http://localhost:8080>。容器内数据在 `/app`，挂载卷后重建容器数据不丢失。
+访问 `http://localhost:8080`。容器内数据在 `/app`，挂载卷后重建容器数据不丢失。
 
 ## 安全提醒
 

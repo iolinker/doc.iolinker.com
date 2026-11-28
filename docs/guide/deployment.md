@@ -126,7 +126,7 @@ docker volume create iolinker-data
 docker run --name iolinker -d -p 8080:80 -e Domain=localhost -v iolinker-data:/app iolinker/iolinker:latest
 ```
 
-Open <http://localhost:8080>. Data lives in `/app` inside the container; with the volume mounted it survives container replacement.
+Open `http://localhost:8080`. Data lives in `/app` inside the container; with the volume mounted it survives container replacement.
 
 ## Security notes
 

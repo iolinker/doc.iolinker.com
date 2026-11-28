@@ -37,11 +37,11 @@ IOLinker is a single binary. No database or runtime needs to be installed: run i
 
    Keep the terminal window open; closing it stops the service.
 
-3. Open <http://localhost:8080> in a browser. macOS and Windows open the browser automatically; for other ports use the `visit address` line in the startup log.
+3. Open `http://localhost:8080` in a browser. macOS and Windows open the browser automatically; for other ports use the `visit address` line in the startup log.
 
 4. Sign in with the account `iolinker` and the initial password `iolinker.com`. Change the password from the account menu right after signing in.
 
-The default port is 80; without `-p` the address is <http://localhost>. For all flags, running in the background and Docker, see [Installation and deployment](deployment).
+The default port is 80; without `-p` the address is `http://localhost`. For all flags, running in the background and Docker, see [Installation and deployment](deployment).
 
 ## 2. Connect a model
 

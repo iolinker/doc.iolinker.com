@@ -37,11 +37,11 @@ IOLinker 是一个二进制文件。下载后无需安装数据库或运行环�
 
    保持终端窗口打开，关闭窗口服务就会停止。
 
-3. 在浏览器打开 <http://localhost:8080>。macOS 和 Windows 会自动打开浏览器；其他端口以启动日志里的 `visit address` 为准。
+3. 在浏览器打开 `http://localhost:8080`。macOS 和 Windows 会自动打开浏览器；其他端口以启动日志里的 `visit address` 为准。
 
 4. 登录。账号是 `iolinker`，初始密码是 `iolinker.com`。登录后立即通过账户菜单修改密码。
 
-端口默认是 80，不加 `-p` 时访问 <http://localhost>。更多参数、后台运行和 Docker 部署见[安装与部署](deployment)。
+端口默认是 80，不加 `-p` 时访问 `http://localhost`。更多参数、后台运行和 Docker 部署见[安装与部署](deployment)。
 
 ## 2. 连接一个模型
 
